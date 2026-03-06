@@ -1,0 +1,183 @@
+<!DOCTYPE>
+<head>
+  <title> my third html</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<div class="navbar">
+  <h3>My Portfolio</h3>
+</div>
+  <body>
+
+<div class="card">
+
+  <img src="https://picsum.photos/200">
+
+  <h2>Riya Kumari</h2>
+  <p>Student</p>
+  <p>I create simple & responsive websites</p>
+
+  <button><a href="https://wa.me/916202243385" class="btn">Hire Me</a></button>
+
+  <div class="section">
+   <div class="section">
+  <h3>About Me</h3>
+  <p>
+    I am a beginner web developer learning HTML & CSS
+    and building mobile-friendly websites.
+  </p>
+</div>
+    <h3>Skills</h3>
+    <p>HTML, CSS, Basic Web Design</p>
+    <div class="section">
+  <h3>Contact Me</h3>
+<form action="https://formspree.io/f/xlgwqvjb" method="POST" class="contact-form">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+<a href="https://wa.me/916202243385" class="whatsapp-btn">
+  WhatsApp Me
+</a>
+</div>
+  </div>
+
+</div>
+
+</body>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background: white;
+  margin: 40px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 350px;
+  border-radius: 5px 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Image */
+img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Button */
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #084298;
+}
+
+/* Sections */
+.section {
+  margin-top: 20px;
+}
+
+p {
+  color: #555;
+}
+.navbar {
+  background-color: #0d6efd;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  position: sticky;
+  top: 0;
+}
+.btn {
+  display: inline-block;
+  background-color: #0d6efd;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.btn:hover {
+  background-color: #084298;
+}
+/* Mobile responsive */
+@media (max-width: 480px) {
+
+  .card {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+.contact-form {
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+</style>
